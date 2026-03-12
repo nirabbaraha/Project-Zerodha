@@ -21,13 +21,21 @@ a {
   border-top: 1px solid #eee;
   padding: 60px 0 40px 0;
   color: #444;
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
 }
 
 .footer-container a {
   color: #666;
   font-size: 0.9rem;
-  transition: color 0.2s ease, padding-left 0.2s ease;
+  transition:
+    color 0.2s ease,
+    padding-left 0.2s ease;
   display: inline-block;
   margin-bottom: 8px;
   text-decoration: none;
@@ -57,7 +65,9 @@ a {
 .social-links a {
   font-size: 1.25rem;
   color: #999;
-  transition: transform 0.3s ease, color 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
 }
 
 .social-links a:hover {
@@ -107,4 +117,10 @@ a {
 
 .footer-bottom-links li:hover {
   color: #387ed1;
+}
+
+.headingRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
